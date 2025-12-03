@@ -1,0 +1,53 @@
+body {
+    font-family: Sour Gummy;
+    background-color: rgb(255, 250, 184);
+    background-image: url('harvard.jpg'); 
+    color: rgb(242, 18, 18);
+}
+
+.container {
+    text-align: center;
+    color: rgb(255, 250, 184);
+    /* background-color: rgb(255, 250, 184); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#calc {
+    background-color: rgb(255, 250, 184);
+    color: rgb(242, 18, 18);
+    border-radius: 8px;
+}
+
+#goal {
+    background-color: rgb(232, 46, 46);
+    color: rgb(255, 250, 184);
+    overflow: hidden;
+    background-attachment: scroll;
+}
+
+#club {
+    background-color: rgb(255, 250, 184);
+    color: rgb(242, 18, 18);
+}
+
+#picture {
+    float: left;
+    width: 33.33%;
+    padding: 5px;
+    background-color: rgb(255, 250, 184);
+}
+
+#pictures:after  {
+    content: "";
+    clear: both;
+    display: table;
+
+}
+
+
+#offer {
+    background-color: rgb(255, 250, 184);
+    text-align: center;
+}
+
